@@ -1,0 +1,1391 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Index - NiceRestaurant Bootstrap Template</title>
+  <meta name="description" content="">
+  <meta name="keywords" content="">
+
+  <!-- Favicons -->
+  <link href="assets/img/favicon.png" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+    rel="stylesheet">
+
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <!-- =======================================================
+  * Template Name: NiceRestaurant
+  * Template URL: https://bootstrapmade.com/nice-restaurant-bootstrap-template/
+  * Updated: May 19 2025 with Bootstrap v5.3.6
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+</head>
+
+<body class="index-page">
+
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+        <!-- Uncomment the line below if you also wish to use an image logo -->
+        <!-- <img src="assets/img/logo.webp" alt=""> -->
+        <h1 class="sitename">Soneto</h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about">Sobre</a></li>
+          <li><a href="#menu">Opções de curso</a></li>
+          <li><a href="#book-a-table">Aula Experimental</a></li>
+          <li><a href="#chefs">Professores</a></li>
+          <li><a href="#events">Eventos</a></li>
+          <li><a href="#contact">Contato</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a class="btn-getstarted d-none d-sm-block" href="#book-a-table">Book a Table</a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero section">
+
+      <div class="container-fluid hero-container" data-aos="fade-up">
+        <div class="row g-0 align-items-center">
+          <div class="col-lg-6 content-col">
+            <div class="content-wrapper">
+              <div class="status-badge">Aulas Experimentais abertas</div>
+              <h2>Onde a música ganha voz e alma.</h2>
+              <p>Acreditamos que cada pessoa carrega uma melodia única. Aqui, cultivamos talento, paixão e
+                sensibilidade, transformando aprendizado em expressão. Seja bem-vindo ao lugar onde a música faz
+                sentido.</p>
+
+              <div class="opening-hours" data-aos="fade-up" data-aos-delay="500">
+                <i class="bi bi-clock"></i>
+                <span>Aberto: 8am - 10pm</span>
+              </div>
+
+              <div class="btn-group">
+                <a href="#book-a-table" class="btn btn-book">Aula Experimental</a>
+                <a href="#menu" class="btn btn-menu">Opções de Cursos</a>
+              </div>
+
+              <div class="social-links">
+                <a href="https://www.facebook.com/soneto.ev/?locale=pt_BR"><i class="bi bi-facebook"></i></a>
+                <a href="https://www.instagram.com/escolademusicasoneto/"><i class="bi bi-instagram"></i></a>
+                <a href="#"><i class="bi bi-whatsapp"></i></a>
+                <a href="https://www.youtube.com/@escolademusicasoneto1685"><i class="bi bi-youtube"></i></a>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6 swiper-col">
+            <div class="swiper hero-swiper init-swiper" data-aos="zoom-out" data-aos-delay="100">
+              <script type="application/json" class="swiper-config">
+                {
+                  "loop": true,
+                  "speed": 800,
+                  "autoplay": {
+                    "delay": 5000
+                  },
+                  "effect": "fade",
+                  "slidesPerView": 1,
+                  "navigation": {
+                    "nextEl": ".swiper-button-next",
+                    "prevEl": ".swiper-button-prev"
+                  }
+                }
+              </script>
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="assets/img/restaurant/1.jpg" alt="Restaurant Ambience">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="assets/img/restaurant/2.webp" alt="Signature Dish">
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="img-container">
+                    <img src="assets/img/restaurant/3.jpg" alt="Expert Chefs">
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-button-next"></div>
+              <div class="swiper-button-prev"></div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+    </section><!-- /Hero Section -->
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row align-items-center gy-4">
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="about-content">
+              <h3>Nossa Jornada Musical</h3>
+              <p class="fst-italic">A música conecta emoções, histórias e pessoas.</p>
+              <p>Cada nota tocada é um passo em nossa jornada, onde o aprendizado se mistura à paixão. Nosso ensino vai
+                além da técnica — buscamos despertar a sensibilidade, a criatividade e a expressão única de cada aluno.
+                Em cada aula, construímos harmonia, ritmo e significado, formando não apenas músicos, mas artistas
+                completos.</p>
+
+              <div class="chef-signature mt-4">
+                <div class="row align-items-center">
+                  <div class="col-auto">
+                    <img src="assets/img/restaurant/11.jpg" class="chef-avatar rounded-circle" alt="Chef Portrait">
+                  </div>
+                  <div class="col">
+                    <p class="chef-message mb-2">"A música é uma linguagem por meio da qual podem ser expressas:
+                      harmonia, criatividade, felicidade, beleza, poesia, complexidade, magia, humor, provocação e
+                      cultura."</p>
+                    <p class="chef-name">Maestro</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="zoom-in" data-aos-delay="300">
+            <div class="about-image-wrapper">
+              <img src="assets/img/restaurant/11.jpg" class="img-fluid main-image shadow" alt="Restaurant Interior">
+              <img src="assets/img/restaurant/12.jpg" class="img-fluid accent-image shadow" alt="Chef Preparing Food">
+              <span class="establishment-year d-flex align-items-center justify-content-center text-center">Est.
+                2005</span>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:15%"></div>
+        <div class="row mt-5 pt-4 features-section" >
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-award"></i>
+              </div>
+              <h4> Reconhecimento e Excelência</h4>
+              <p>Nosso trabalho já foi aplaudido em festivais, recitais e corações. Aqui, cada conquista é afinada com
+                dedicação.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-egg-fried"></i>
+              </div>
+              <h4>Talento em Cada Nota</h4>
+              <p>Valorizamos a originalidade e incentivamos que cada aluno encontre sua própria voz musical, com
+                criatividade e autenticidade.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-people"></i>
+              </div>
+              <h4>Equipe de Mestres da Música</h4>
+              <p>Professores apaixonados e experientes, que vivem a música e transformam aprendizado em inspiração.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="500">
+            <div class="feature-box">
+              <div class="feature-icon">
+                <i class="bi bi-heart"></i>
+              </div>
+              <h4>Ensinamos com Alma</h4>
+              <p>Mais do que teoria e técnica, transmitimos amor pela arte. Aqui, cada acorde nasce do coração.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-3">
+          <div class="col-lg-12" data-aos="fade-up" data-aos-delay="200">
+            <div class="stats-container">
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="15"
+                    data-purecounter-duration="0" class="purecounter">15</span>+</span>
+                <p class="stat-label">Anos de Experiência</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="5"
+                    data-purecounter-duration="0" class="purecounter">20</span></span>
+                <p class="stat-label">Professores Especializados</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="3"
+                    data-purecounter-duration="0" class="purecounter">3</span></span>
+                <p class="stat-label">Prêmios em Festivais Musicais</p>
+              </div>
+
+              <div class="stat-item">
+                <span class="stat-number"><span data-purecounter-start="0" data-purecounter-end="1000"
+                    data-purecounter-duration="0" class="purecounter">1000</span>+</span>
+                <p class="stat-label">Alunos Encantados</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /About Section -->
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Opções de Cursos</h2>
+        <p>Descubra o ritmo que combina com você. Da iniciação ao aperfeiçoamento, temos aulas para todos os estilos e
+          idades.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up">
+
+        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+
+          <div class="menu-filters isotope-filters mb-5">
+            <ul>
+              <li data-filter="*" class="filter-active">Todos</li>
+              <li data-filter=".filter-starters">Iniciação Musical</li>
+              <li data-filter=".filter-main">Instrumentos</li>
+              <li data-filter=".filter-dessert">Teoria Musical</li>
+            </ul>
+          </div>
+
+          <div class="menu-container isotope-container row gy-4">
+
+            <!-- Regular Menu Items -->
+
+
+            <!-- bebes-->
+            <div class="row">
+              <div class="isotope-item filter-starters" style="display: inline-block;  width: 50%">
+                <div class="menu-item d-flex align-items-center gap-4">
+                  <img src="assets/img/restaurant/ini.JPEG" alt="Starter" class="menu-img img-fluid rounded-3">
+                  <div class="menu-content">
+                    <h5>Descobrindo a Música – Crianças <span class="menu-tag">De 4 a 7 anos</span></h5>
+                    <p>Introdução lúdica aos sons, ritmo e expressão musical com jogos, instrumentos de percussão e muita
+                      criatividade.</p>
+                    <div class="price">R$180/mês</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="isotope-item filter-starters" style="display: inline-block; width: 50%;">
+                <div class="d-flex menu-item align-items-center gap-4">
+                  <img src="assets/img/restaurant/ini2.jpg" alt="Starter" class="menu-img img-fluid rounded-3">
+                  <div class="menu-content">
+                    <h5>Primeiros Sons – Bebês <span class="menu-tag">De 6 meses a 3 anos (acompanhados por um
+                        responsável)</span></h5>
+                    <p>Atividades sensoriais, canto, movimento e estímulos musicais para fortalecer o vínculo e o
+                      desenvolvimento desde os primeiros meses.</p>
+                    <div class="price">R$180/mês</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+
+            <!-- Instrumentos-->
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/bate.JPEG" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Bateria <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Aprenda ritmos variados e coordenação com a bateria. Desenvolva controle do tempo e energia para
+                    conduzir qualquer banda ou projeto musical com precisão e potência.</p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/per.jpg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Percussão <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Aprenda ritmos variados utilizando diferentes instrumentos de percussão. Desenvolva coordenação
+                    motora, controle do tempo e espírito de grupo para tocar com precisão e energia.</p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/pia.jpg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Piano e Teclado <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Aprenda a tocar piano de forma envolvente, combinando exercícios práticos, leitura de partituras e
+                    exploração de diversos estilos musicais. Desenvolva coordenação, ritmo e sensibilidade musical em um
+                    ambiente inspirador.
+
+                  </p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/11.jpg" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Violão <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Descubra o violão através de aulas dinâmicas que ensinam acordes, ritmos e repertório popular.
+                    Aperfeiçoe sua técnica e ganhe confiança para tocar suas músicas favoritas com estilo e
+                    criatividade.
+
+                  </p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/gui.JPEG" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Guitarra <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Explore a guitarra com técnicas de dedilhado, acordes e solos. Desenvolva seu estilo próprio e
+                    aprenda a interpretar diferentes gêneros musicais com energia e personalidade. </p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/bai.JPEG" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Baixo <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Aprenda linhas de baixo que sustentam a música, desenvolvendo senso rítmico e harmônico. Trabalhe
+                    com grooves variados para criar a base perfeita em qualquer estilo.</p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/2.webp" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Violino <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Explore o violino com atenção à postura, técnica do arco e da mão esquerda, além da leitura
+                    musical. Desenvolva a musicalidade e a disciplina necessárias para expressar emoção em cada nota.
+                  </p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 isotope-item filter-main">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/canto.JPEG" alt="Main Course" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5>Canto <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Desperte sua voz com exercícios que aprimoram respiração, afinação e expressão. Ganhe segurança
+                    para interpretar músicas com emoção e presença, explorando todo o potencial do seu instrumento
+                    vocal. </p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+
+
+
+            <!-- teoria-->
+            <div class="col-lg-6 isotope-item filter-dessert">
+              <div class="d-flex menu-item align-items-center gap-4">
+                <img src="assets/img/restaurant/lei.jpg" alt="Dessert" class="menu-img img-fluid rounded-3">
+                <div class="menu-content">
+                  <h5> Leitura e Escrita Musical <span class="menu-tag">Todas as Idades</span></h5>
+                  <p>Aprenda a ler e escrever partituras, entender escalas, intervalos e harmonia de forma clara e
+                    prática. Desenvolva sua compreensão musical para tocar, cantar ou compor com mais consciência e
+                    profundidade.</p>
+                  <div class="price">R$180/mês</div>
+                </div>
+              </div>
+            </div>
+
+
+
+
+
+          </div>
+
+
+
+
+
+        </div>
+
+    </section><!-- /Menu Section -->
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>O que dizem sobre nós</h2>
+        <p>A música transforma vidas — e é isso que buscamos todos os dias. Conheça a experiência de quem vive essa
+          jornada conosco:</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="swiper init-swiper">
+          <script type="application/json" class="swiper-config">
+            {
+              "loop": true,
+              "speed": 600,
+              "autoplay": {
+                "delay": 5000
+              },
+              "slidesPerView": "auto",
+              "pagination": {
+                "el": ".swiper-pagination",
+                "type": "bullets",
+                "clickable": true
+              },
+              "breakpoints": {
+                "320": {
+                  "slidesPerView": 1,
+                  "spaceBetween": 40
+                },
+                "1200": {
+                  "slidesPerView": 3,
+                  "spaceBetween": 1
+                }
+              }
+            }
+          </script>
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <h3>Desenvolvimento musical com afeto e técnica.</h3>
+                <p>
+                  As aulas para bebês são encantadoras! Meu pequeno de 2 anos adora e já responde aos sons com alegria.
+                  É lindo ver esse vínculo sendo criado através da música.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-9.webp" class="testimonial-img" alt="">
+                  <h3>Saul Goodman</h3>
+
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <h3>Ambiente acolhedor e professores incríveis</h3>
+                <p>
+                  Minha filha começou nas aulas de piano e está apaixonada. A didática é excelente e o carinho com as
+                  crianças faz toda a diferença. Recomendo de olhos fechados!
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-f-5.webp" class="testimonial-img" alt="">
+                  <h3>Sara Wilsson</h3>
+
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <h3>Voltei a sonhar com a música!</h3>
+                <p>
+                  Comecei a fazer aulas de canto depois de anos afastado da música e me surpreendi com o quanto evoluí
+                  em pouco tempo. A equipe é muito profissional e atenciosa.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-f-12.webp" class="testimonial-img" alt="">
+                  <h3>Jena Karlis</h3>
+
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <h3>Mais que uma escola, uma família musical.</h3>
+                <p>
+                  Meu filho faz aula de bateria e eu faço violão. É um lugar onde a gente aprende, se diverte e se sente
+                  parte de algo especial.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-12.webp" class="testimonial-img" alt="">
+                  <h3>Matt Brandon</h3>
+
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+            <div class="swiper-slide">
+              <div class="testimonial-item">
+                <div class="stars">
+                  <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+                    class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                </div>
+                <h3>A melhor escolha que já fiz!</h3>
+                <p>
+                  Estudo violino há 1 ano e nunca imaginei que iria me desenvolver tanto. A estrutura da escola e a
+                  qualidade dos professores são excelentes.
+                </p>
+                <div class="profile mt-auto">
+                  <img src="assets/img/person/person-m-13.webp" class="testimonial-img" alt="">
+                  <h3>John Larson</h3>
+
+                </div>
+              </div>
+            </div><!-- End testimonial item -->
+
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+
+    </section><!-- /Testimonials Section -->
+
+    <!-- Chefs Section -->
+    <section id="chefs" class="chefs section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Professores</h2>
+        <p>Mestres apaixonados pela música e pela arte de ensinar. Cada um com sua bagagem, seu som e sua forma única de
+          transformar aprendizado em inspiração.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row">
+          <div class="col-lg-5">
+            <div class="chef-highlight" data-aos="fade-right" data-aos-delay="200">
+              <figure class="chef-image">
+                <img src="assets/img/restaurant/11.jpg" class="img-fluid" alt="Executive Chef">
+              </figure>
+              <div class="chef-details">
+
+                <h2>Prof. Leo</h2>
+                <div class="chef-awards">
+                  <span><i class="bi bi-star-fill"></i> Técnica Apurada</span>
+                  <span><i class="bi bi-star-fill"></i> Domínio de Estilos Musicais</span>
+                </div>Com vasta experiência como músico e educador, Leo transforma teoria em prática de forma acessível,
+                dinâmica e motivadora. Seu método valoriza o estilo próprio de cada aluno, incentivando a criatividade e
+                o domínio técnico dos instrumentos. Apaixonado por música desde a infância, Leo acredita que aprender
+                deve ser leve, inspirador e, acima de tudo, divertido.</p>
+
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <div class="team-container" data-aos="fade-left" data-aos-delay="300">
+              <div class="row g-4">
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="chef-img">
+                      <img src="assets/img/restaurant/gio.jpg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Prof. Gio</h4>
+                      <p class="role">Professora de Canto</p>
+                      <p class="details">Dona de uma voz marcante e uma didática envolvente, Gio trabalha desde a
+                        técnica vocal até a expressão emocional, ajudando cada aluno a encontrar sua verdadeira voz.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="250">
+                    <div class="chef-img">
+                      <img src="assets/img/restaurant/fari.jpg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Prof. Farias</h4>
+                      <p class="role">Professor de Guitarra, Violão e Baixo</p>
+                      <p class="details">Farias combina experiência e carisma nas aulas, focando em repertórios atuais e
+                        construção de base técnica sólida. Seu objetivo é fazer o aluno se sentir confiante e pronto
+                        para o palco.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="chef-img">
+                      <img src="assets/img/restaurant/ca.jpg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Prof. Camila</h4>
+                      <p class="role">Professora de Piano, Canto, Iniciação Musical, Música Infantil e Bateria</p>
+                      <p class="details">Camila tem o dom de ensinar com leveza e entusiasmo. Transita com facilidade
+                        entre o piano e a bateria, incentivando alunos de todas as idades a se expressarem com
+                        liberdade.</p>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="chef-card" data-aos="zoom-in" data-aos-delay="350">
+                    <div class="chef-img">
+                      <img src="assets/img/restaurant/bru.jpg" class="img-fluid" alt="Chef Portrait">
+                      <div class="social-links">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                      </div>
+                    </div>
+                    <div class="chef-info">
+                      <h4>Prof. Bruna</h4>
+                      <p class="role">Professora de Piano, Canto, Iniciação Musical e Música Infantil</p>
+                      <p class="details">Com uma abordagem sensível e criativa, Bruna encanta os pequenos e conduz
+                        iniciantes com carinho e técnica. Sua formação sólida e energia positiva tornam cada aula uma
+                        descoberta sonora.</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Chefs Section -->
+
+    <!-- Book A Table Section -->
+    <section id="book-a-table" class="book-a-table section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row gy-5 mb-5">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="reservation-info">
+              <div class="text-content">
+                <h3>Agende sua Aula Experimental</h3>
+                <p>Quer começar sua jornada musical? Entre em contato conosco e agende sua aula experimental. Estamos
+                  prontos para te receber com música, carinho e muita dedicação!</p>
+
+                <div class="reservation-details mt-4">
+                  <div class="detail-item">
+                    <i class="bi bi-clock"></i>
+                    <div>
+                      <h5>Horário de Funcionamento</h5>
+                      <p>Segunda - Sexta: 08:00 AM - 10:00 PM<br>
+                        Sábado: 08:00 AM - 12:00 AM</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                      <h5>Localização</h5>
+                      <p>R. Portão, 701 - Centro<br>
+                        Estância Velha - RS</p>
+                    </div>
+                  </div>
+
+                  <div class="detail-item">
+                    <i class="bi bi-telephone"></i>
+                    <div>
+                      <h5>Fale Conosco</h5>
+                      <p>+55 (51) 3561-6007</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="300">
+            <div class="reservation-image">
+              <img src="assets/img/restaurant/capa2.JPEG" alt="Restaurant interior" class="img-fluid rounded">
+            </div>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="col-12" data-aos="fade-up" data-aos-delay="400">
+            <div class="reservation-form-wrapper">
+              <div class="form-header">
+                <h3>Agende sua Aula ou Visita</h3>
+                <p>Preencha o formulário abaixo e entraremos em contato para confirmar o agendamento.</p>
+              </div>
+        
+              <form id="agendamento-form" class="php-email-form mt-4">
+                <div class="row gy-4">
+        
+                  <div class="col-lg-4 form-group">
+                    <input type="text" name="name" class="form-control" placeholder="Seu Nome" required>
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="email" name="email" class="form-control" placeholder="Seu E-mail" required>
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="text" name="phone" class="form-control" placeholder="Seu Telefone" required>
+                  </div>
+        
+                  <div class="col-lg-4 form-group">
+                    <select id="appointmentType" name="appointmentType" class="form-select" required onchange="toggleFields()">
+                      <option value="">Tipo de Agendamento</option>
+                      <option value="aula">Aula Experimental</option>
+                      <option value="visita">Visita à Escola</option>
+                      <option value="evento">Evento Especial</option>
+                    </select>
+                  </div>
+        
+                  <div class="col-lg-4 form-group" id="peopleSelect" style="display:none;">
+                    <select name="people" class="form-select">
+                      <option value="">Número de Participantes</option>
+                      <option value="1">1 Pessoa</option>
+                      <option value="2">2 Pessoas</option>
+                      <option value="3">3 Pessoas</option>
+                      <option value="4">4 Pessoas</option>
+                      <option value="5">5 Pessoas</option>
+                      <option value="6+">6 ou mais</option>
+                    </select>
+                  </div>
+        
+                  <div class="col-lg-4 form-group" id="instrumentSelect" style="display:none;">
+                    <select name="instrument" class="form-select">
+                      <option value="">Selecione o Instrumento</option>
+                      <option value="piano">Piano</option>
+                      <option value="vocal">Vocal</option>
+                      <option value="violao">Violão</option>
+                      <option value="baixo">Baixo</option>
+                      <option value="guitarra">Guitarra</option>
+                      <option value="bateria">Bateria</option>
+                      <option value="violino">Violino</option>
+                      <option value="saxofone">Saxofone</option>
+                      <option value="percussao">Percussão</option>
+                    </select>
+                  </div>
+        
+                  <div class="col-lg-4 form-group">
+                    <input type="date" name="date" class="form-control" required>
+                  </div>
+                  <div class="col-lg-4 form-group">
+                    <input type="time" name="time" class="form-control" required>
+                  </div>
+        
+                  <div class="form-group mt-4">
+                    <textarea name="message" class="form-control" rows="3" placeholder="Observações (opcional)"></textarea>
+                  </div>
+                </div>
+        
+                <div class="text-center mt-4">
+                  <button type="submit" class="btn-book-table">Enviar Solicitação</button>
+                </div>
+              </form>
+        
+              <!-- Escolha de contato -->
+              <div id="contact-preference" style="display:none; margin-top: 30px; text-align: center;">
+                <h5>Como você prefere ser contatado para confirmação?</h5>
+                <button onclick="finishForm('celular')" class="btn btn-primary m-2" style="background:#1E90FF; border:none; color:#fff; border-radius:5px; padding:10px 20px;">📞 Celular</button>
+                <button onclick="finishForm('email')" class="btn btn-secondary m-2" style="background:#1E90FF; border:none; color:#fff; border-radius:5px; padding:10px 20px;">📧 E-mail</button>
+              </div>
+        
+              <!-- Mensagem final -->
+              <div id="final-message" style="display:none; margin-top: 30px; text-align: center;">
+                <div class="alert alert-success" role="alert" style="background:#d4edda; color:#155724; padding:15px; border-radius:8px;">
+                  Obrigado! Em breve entraremos em contato para confirmar seu agendamento. 🎵
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        
+        <script>
+          function toggleFields() {
+            const tipo = document.getElementById('appointmentType').value;
+            const peopleSelect = document.getElementById('peopleSelect');
+            const instrumentSelect = document.getElementById('instrumentSelect');
+        
+            // Mostrar número de participantes só para visita e evento
+            peopleSelect.style.display = (tipo === 'visita' || tipo === 'evento') ? 'block' : 'none';
+        
+            // Mostrar instrumento só para aula experimental
+            instrumentSelect.style.display = (tipo === 'aula') ? 'block' : 'none';
+          }
+        
+          const form = document.getElementById("agendamento-form");
+          const contactPrefDiv = document.getElementById("contact-preference");
+          const finalMsgDiv = document.getElementById("final-message");
+          let formDataGlobal = null;
+        
+          form.addEventListener("submit", function(e) {
+            e.preventDefault();
+        
+            if (!form.checkValidity()) {
+              form.reportValidity();
+              return;
+            }
+        
+            formDataGlobal = new FormData(form);
+        
+            form.style.display = "none";
+            contactPrefDiv.style.display = "block";
+          });
+        
+          async function finishForm(metodo) {
+            contactPrefDiv.style.display = "none";
+            finalMsgDiv.style.display = "block";
+        
+            formDataGlobal.append('preferencia_contato', metodo);
+        
+            try {
+              const response = await fetch('enviar.php', {
+                method: 'POST',
+                body: formDataGlobal
+              });
+        
+              const text = await response.text();
+              console.log('Resposta do PHP:', text);
+        
+            } catch (error) {
+              console.error('Erro ao enviar formulário:', error);
+              alert('Erro ao enviar formulário. Tente novamente.');
+              finalMsgDiv.style.display = "none";
+              form.style.display = "block";
+              return;
+            }
+        
+            setTimeout(() => {
+              finalMsgDiv.style.display = "none";
+              form.reset();
+              form.style.display = "block";
+            }, 5000);
+          }
+        </script>
+        
+        
+
+
+    </section><!-- /Book A Table Section -->
+
+    <!-- Location Section -->
+    <section id="location" class="location section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Localização</h2>
+        <p>Nossa escola está situada em um espaço acolhedor e de fácil acesso, ideal para quem busca aprender, criar e
+          se inspirar todos os dias.</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-right" data-aos-delay="200">
+            <div class="map-container">
+
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3467.359371066659!2d-51.179330400000005!3d-29.6513444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95195b388f46873f%3A0xacf102cb165f22f1!2sEscola%20de%20M%C3%BAsica%20Soneto!5e0!3m2!1spt-BR!2sbr!4v1751565893443!5m2!1spt-BR!2sbr"
+                width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-left" data-aos-delay="200">
+            <div class="info-container">
+              <div class="section-header">
+                <h2>Encontre-nos</h2>
+                <p>Venha nos visitar e sinta a música de perto!</p>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="info-icon">
+                  <i class="bi bi-geo-alt"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Nossa Localização</h3>
+                  <p>R. Portão, 701 - Centro, Estância Velha - RS, 93600-000</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="400">
+                <div class="info-icon">
+                  <i class="bi bi-telephone"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Agendamentos</h3>
+                  <p>+55 (51) 3561-6007</p>
+                  <p class="small-text">Recomendamos agendar sua aula experimental com pelo menos 48 horas de
+                    antecedência.</p>
+                </div>
+              </div>
+
+              <div class="info-card" data-aos="fade-up" data-aos-delay="500">
+                <div class="info-icon">
+                  <i class="bi bi-clock"></i>
+                </div>
+                <div class="info-content">
+                  <h3>Horários de Funcionamento</h3>
+                  <div class="hours-grid">
+                    <div class="day">Segunda - Sexta</div>
+                    <div class="time">08:00 AM - 10:00 PM</div>
+
+                    <div class="day">Sábado</div>
+                    <div class="time">08:00 AM - 12:00 AM</div>
+
+                    <div class="day">Domingo</div>
+                    <div class="time">Fechados</div>
+
+                    <div class="day">Horário de Almoço</div>
+                    <div class="time">12:00 AM - 13:00 PM</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="cta-wrapper" data-aos="fade-up" data-aos-delay="600">
+                <a href="#" class="btn-book">Agende uma Aula Experimental</a>
+                <a href="#" class="btn-contact">Nos Contacte</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Location Section -->
+
+    <!-- Events Section -->
+    <section id="events" class="events section">
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <div class="intro-text text-center mb-5" data-aos="fade-up" data-aos-delay="150">
+          <h2>Crie Momentos Inesquecíveis com Música</h2>
+          <p>Acreditamos que a música tem o poder de transformar experiências em memórias eternas.
+            Com eventos emocionantes e bem organizados, proporcionamos aos alunos e suas famílias vivências únicas no palco — com brilho, dedicação e muita arte.</p>
+        </div>
+
+        <div class="event-types">
+          <div class="row">
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-calendar-heart"></i>
+                </div>
+                <h3>Grande Espetáculo</h3>
+                <p>Nosso evento mais grandioso do ano acontece no Teatro Feevale, em Novo Hamburgo, com a participação de mais de 400 alunos, para celebrar o talento, o esforço e a evolução musical de cada estudante.</p>
+                <span class="capacity"> +1.500 pessoas presentes</span>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-building"></i>
+                </div>
+                <h3>Espetáculos Menores</h3>
+                <p>Uma apresentação de porte menor, realizada em um teatro mais intimista, mas com o mesmo propósito dos nossos grandes eventos:
+                  valorizar a evolução de cada aluno no palco.
+                  O ambiente acolhedor favorece a troca entre estudantes, professores e familiares, reforçando o protagonismo musical de cada participante.</p>
+                <span class="capacity">+500 pessoas presentes</span>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+              <div class="event-type-card">
+                <div class="icon-wrapper">
+                  <i class="bi bi-people"></i>
+                </div>
+                <h3>Semana de Apresentações</h3>
+                <p>Durante três dias consecutivos, todos os alunos se apresentam em formatos variados dentro da própria escola.
+                  São apresentações individuais, que permitem a cada estudante demonstrar, de forma mais protagonista, um pouco do que vem aprendendo ao longo das aulas.
+                  É um momento especial de troca, prática de palco e valorização da jornada de cada músico.</p>
+                <span class="capacity">Sem limite de pessoas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-showcase" data-aos="fade-up" data-aos-delay="150">
+          <div class="row g-3">
+            <div class="col-lg-8">
+              <div class="main-image" data-aos="zoom-in" data-aos-delay="200">
+                <img src="assets/img/restaurant/capa4.JPEG" alt="Event Space" class="img-fluid">
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="row g-3">
+                <div class="col-lg-12 col-md-6">
+                  <div class="gallery-item" data-aos="zoom-in" data-aos-delay="250">
+                    <img src="assets/img/restaurant/capa.JPEG" alt="Event" class="img-fluid">
+                  </div>
+                </div>
+                <div class="col-lg-12 col-md-6">
+                  <div class="gallery-item" data-aos="zoom-in" data-aos-delay="300">
+                    <img src="assets/img/restaurant/ini2.jpg" alt="Event" class="img-fluid">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="event-cta" data-aos="fade-up" data-aos-delay="200">
+          <div class="row align-items-center">
+            <div class="col-lg-8">
+              <h3>Pronto para planejar seu evento especial?</h3>
+              <p>Nossa equipe está pronta para transformar sua ideia em uma experiência musical inesquecível.
+                Entre em contato conosco e vamos conversar sobre seu evento com carinho e atenção aos detalhes.
+                
+                </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+              <a href="#" class="btn-reserve">Faça sua Reserva</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-events" data-aos="fade-up" data-aos-delay="200">
+          <h3>Próximos Eventos em Destaque</h3>
+
+          <div class="row g-4">
+            <div class="col-lg-6 col-md-6">
+              <div class="featured-event-card" data-aos="fade-up" data-aos-delay="250">
+                <div class="event-date">
+                  <span class="month">Ago</span>
+                  <span class="day">5</span>
+                </div>
+                <div class="event-content">
+                  <div class="event-image">
+                    <img src="assets/img/restaurant/gui.JPEG" alt="Summer Wine Festival" class="img-fluid">
+                  </div>
+                  <div class="event-info">
+                    <h4>"Nenhum de Nós" com Participação Especial</h4>
+                    <ul class="event-meta">
+                      <li><i class="bi bi-clock"></i> 8:00 PM - 10:00 PM</li>
+                      <li><i class="bi bi-geo-alt"></i> Teatro União</li>
+                    </ul>
+                    <p>Este ano, o evento terá como tema especial a trajetória e as músicas da banda Nenhum de Nós, e contará com a participação especial de um dos vocalistas da banda, em um momento único de integração entre os alunos e a música nacional.
+                    </p>
+                    <a href="#" class="btn-details">Ver Detalhes </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-6 col-md-6">
+              <div class="featured-event-card" data-aos="fade-up" data-aos-delay="300">
+                <div class="event-date">
+                  <span class="month">Dez</span>
+                  <span class="day">22</span>
+                </div>
+                <div class="event-content">
+                  <div class="event-image">
+                    <img src="assets/img/restaurant/2.webp" alt="Gourmet Tasting Night" class="img-fluid">
+                  </div>
+                  <div class="event-info">
+                    <h4>As melhores Músicas de Todos os Tempos</h4>
+                    <ul class="event-meta">
+                      <li><i class="bi bi-clock"></i> 8:00 PM - 11:00 PM</li>
+                      <li><i class="bi bi-geo-alt"></i> Teatro Feevale</li>
+                    </ul>
+                    <p>Um grande concerto que reúne mais de 400 alunos no palco e encanta mais de 1.500 pessoas na plateia. Uma celebração inesquecível da música e do talento dos nossos estudantes.
+                    </p>
+                    <a href="#" class="btn-details">Ver Detalhes</a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Events Section -->
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <!-- Section Title -->
+      <div class="container section-title" data-aos="fade-up">
+        <h2>Contato</h2>
+        <p>Tem alguma dúvida, deseja agendar uma aula experimental ou saber mais sobre nossos cursos e eventos?
+          <br>Entre em contato com a nossa equipe — teremos prazer em atender você!</p>
+      </div><!-- End Section Title -->
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+        <!-- Contact Info Boxes -->
+        <div class="row gy-4 mb-5">
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-geo-alt"></i>
+              </div>
+              <div class="info-content">
+                <h4>Endereço</h4>
+                <p>R. Portão, 701 – Centro
+                  Estância Velha – RS, 93600-000</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-envelope"></i>
+              </div>
+              <div class="info-content">
+                <h4>Email para Contato</h4>
+                <p>contato@escolademusica.com.br<br>
+                  secretaria@escolademusica.com.br</p>
+              
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+            <div class="contact-info-box">
+              <div class="icon-box">
+                <i class="bi bi-headset"></i>
+              </div>
+              <div class="info-content">
+                <h4>Horário de Atendimento</h4>
+                <p>Segunda a Sexta: 8 AM - 9 PM</p>
+                <p>Sábado: 8 AM - 12 AM</p>
+                <p>Domingo: Fechado</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Google Maps (Full Width) -->
+      <div class="map-section" data-aos="fade-up" data-aos-delay="200">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3467.359371066659!2d-51.179330400000005!3d-29.6513444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95195b388f46873f%3A0xacf102cb165f22f1!2sEscola%20de%20M%C3%BAsica%20Soneto!5e0!3m2!1spt-BR!2sbr!4v1751565893443!5m2!1spt-BR!2sbr"
+          width="100%" height="500" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+
+      <!-- Contact Form Section (Overlapping) -->
+      <div class="container form-container-overlap">
+        <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="300">
+          <div class="col-lg-10">
+            <div class="contact-form-wrapper">
+              <h2 class="text-center mb-4">Fale Conosco</h2>
+
+              <form action="forms/contact.php" method="post" class="php-email-form">
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-person"></i>
+                        <input type="text" class="form-control" name="name" placeholder="Nome Completo" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-6">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-envelope"></i>
+                        <input type="email" class="form-control" name="email" placeholder="E-mail" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-md-12">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-text-left"></i>
+                        <input type="text" class="form-control" name="sbject" placeholder="Assunto" required="">
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="form-group">
+                      <div class="input-with-icon">
+                        <i class="bi bi-chat-dots message-icon"></i>
+                        <textarea class="form-control" name="message" placeholder="Mensagem..."
+                          style="height: 180px" required=""></textarea>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div class="col-12">
+                    <div class="loading">Carregando</div>
+                    <div class="error-message"></div>
+                    <div class="sent-message">Sua mensagem foi enviada com sucesso!. Obrigada!</div>
+                  </div>
+
+                  <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-primary btn-submit">envie</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section><!-- /Contact Section -->
+
+  </main>
+
+  <footer id="footer" class="footer">
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+        <div class="col-lg-5 col-md-12 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Escola de Música Soneto</span>
+          </a>
+          <p>Promovemos o ensino musical com qualidade, acolhimento e paixão pela arte.
+            Mais que uma escola — um espaço para descobrir talentos, construir histórias e viver a música.</p>
+          <div class="social-links d-flex mt-4">
+            <a href=""><i class="bi bi-twitter-x"></i></a>
+            <a href=""><i class="bi bi-facebook"></i></a>
+            <a href=""><i class="bi bi-instagram"></i></a>
+            <a href=""><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Links Úteis</h4>
+          <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Sobre</a></li>
+            <li><a href="#">Serviços</a></li>
+            <li><a href="#">Termos de Serviço</a></li>
+            <li><a href="#">Política de Privacidade</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-6 footer-links">
+          <h4>Nossos Serviços</h4>
+          <ul>
+            <li><a href="#">Piano e Teclado</a></li>
+            <li><a href="#">Violão, Guitarra e Baixo</a></li>
+            <li><a href="#">Canto</a></li>
+            <li><a href="#">Bateria e Percussão</a></li>
+            <li><a href="#">Musicalização Infantil</a></li>
+            <li><a href="#">Teoria Musical</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-3 col-md-12 footer-contact text-center text-md-start">
+          <h4>Contacte-nos</h4>
+          <p>R. Portão, 701 – Centro</p>
+          <p>Estância Velha – RS, 93600-000</p>
+          
+          <p class="mt-4"><strong>Telefone:</strong> <span>(51) 99999-9999</span></p>
+          <p><strong>Email:</strong> <span>contato@escolademusica.com.br</span></p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>© <span>Copyright</span> <strong class="px-1 sitename">Soneto</strong> <span>Todos os direitos Reservados.</span>
+      </p>
+      <div class="credits">
+        <!-- All the links in the footer should remain intact. -->
+        <!-- You can delete the links only if you've purchased the pro version. -->
+        <!-- Licensing information: https://bootstrapmade.com/license/ -->
+        <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+        Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
+      class="bi bi-arrow-up-short"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+  <!-- Main JS File -->
+  <script src="assets/js/main.js"></script>
+
+</body>
+
+</html>
